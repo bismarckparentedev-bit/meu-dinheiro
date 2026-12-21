@@ -28,3 +28,5 @@ Abra `http://localhost:8765/index.html`. No Chrome do Android, abra o menu e esc
 - `manifest.json` e `icon-*.png`: dados da instalação como app
 
 Os dados ficam no `localStorage` do navegador (chave `md`). Use *Mais → Exportar backup* de vez em quando.
+
+Licença: [MIT](LICENSE).
